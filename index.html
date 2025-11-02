@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reeti Gupta - Software Engineer</title>
+    <!-- Load Tailwind CSS CDN for utility classes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <!-- Link External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="selection:bg-purple-500 selection:text-white">
+
+    <!-- 0. Header Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[rgba(18,18,18,0.8)] backdrop-blur-sm p-4 border-b border-[#333333]">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <!-- Logo/Name -->
+            <a href="#home" class="text-xl font-bold font-mono tracking-wider">
+                <span class="text-white">Reeti Gupta</span><span class="text-purple-500">._</span>
+            </a>
+            
+            <!-- Navigation Links -->
+            <nav class="space-x-4 hidden sm:flex">
+                <a href="#home" class="nav-link active" data-section="home"> <span class="nav-number">01</span> // home</a>
+                <a href="#expertise" class="nav-link" data-section="expertise"> <span class="nav-number">02</span> // expertise</a>
+                <a href="#work" class="nav-link" data-section="work"> <span class="nav-number">03</span> // work</a>
+                <a href="#experience" class="nav-link" data-section="experience"> <span class="nav-number">04</span> // experience</a>
+                <a href="#contact" class="nav-link" data-section="contact"> <span class="nav-number">05</span> // contact</a>
+            </nav>
+
+            <!-- Mobile Menu Icon -->
+            <button id="mobile-menu-button" class="sm:hidden text-white text-xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="fixed inset-0 bg-[rgba(18,18,18,0.95)] z-[60] transform translate-x-full transition-transform duration-300 sm:hidden">
+        <div class="flex justify-end p-4">
+            <button id="close-menu-button" class="text-white text-3xl"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <nav class="flex flex-col items-center space-y-8 text-2xl pt-10">
+            <a href="#home" class="nav-link active text-white" data-section="home" onclick="closeMobileMenu()"> <span class="nav-number">01</span> // home</a>
+            <a href="#expertise" class="nav-link text-white" data-section="expertise" onclick="closeMobileMenu()"> <span class="nav-number">02</span> // expertise</a>
+            <a href="#work" class="nav-link text-white" data-section="work" onclick="closeMobileMenu()"> <span class="nav-number">03</span> // work</a>
+            <a href="#experience" class="nav-link text-white" data-section="experience" onclick="closeMobileMenu()"> <span class="nav-number">04</span> // experience</a>
+            <a href="#contact" class="nav-link text-white" data-section="contact" onclick="closeMobileMenu()"> <span class="nav-number">05</span>// contact</a>
+        </nav>
+    </div>
+
+    <!-- 1. HOME SECTION -->
+    <section id="home" class="h-screen flex flex-col justify-center items-center text-center p-4 pt-20 relative overflow-hidden">
+        <!-- Abstract Background Cubes -->
+        <div class="absolute inset-0 z-0 opacity-10" style="background-image: url('bgimage.webp'); background-size: cover; background-position: center;"></div>
+         <div class="relative z-10">
+            
+            <div class="mb-6">
+            
+                <img src="reeti.jpg" 
+                     onerror="this.src='https://placehold.co/128x128/6D28D9/FFFFFF?text=TS'" 
+                     alt="Reeti/Avatar" 
+                     class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-purple-500 shadow-xl"
+                >
+            </div>
+        
+            <h1 class="hero-title text-white mb-4">Reeti Gupta</h1>
+            <p class="text-xl md:text-2xl text-gray-300 font-mono tracking-widest">
+                SOFTWARE ENGINEER IN MAKING.
+            </p>
+
+            <!-- Short Bio and Awards/Recognition placeholder -->
+            <div class="mt-12 text-center max-w-xl mx-auto">
+                <p class="text-sm text-gray-400 mb-4">
+                    Third year Computer Science and Engineering Student at VNIT, Nagpur. Passionate about building scalable software, creating effective solutions, and learning every day to grow professionally in the IT field.
+                </p>
+                
+            </div>
+            
+           
+        </div>
+         <!-- Scroll Down Indicator -->
+            <a href="#expertise" class="absolute bottom-10 left-1/2 transform -translate-x-1/2 p-3 border-2 border-gray-500 rounded-full hover:border-purple-500 transition-colors duration-300">
+                <i class="fa-solid fa-arrow-down text-gray-500 hover:text-purple-500"></i>
+            </a>
+    </section>
+
+    <!-- 2. EXPERTISE SECTION -->
+    <section id="expertise" class="min-h-screen pt-20 p-8 flex flex-col items-center">
+        <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-12">My Expertise</h2>
+        
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Expertise 1: Software Development -->
+            <div class="expertise-card p-8 rounded-xl text-center">
+                <div class="text-center">
+                    <i class="fa-solid fa-laptop-code text-5xl text-purple-500"></i>
+                </div>
+                <h3 class="font-bold text-2xl mt-4 text-white">Software Development</h3>
+                <h4 class="font-mono text-lg text-gray-400">C,C++,Java(basic)</h4>
+                <p class="text-sm text-gray-400 mt-4">
+                    Experienced in both functional and OOP languages. Proficient in building robust and efficient application logic.
+                </p>
+            </div>
+            
+            <!-- Expertise 2: web Dev -->
+            <div class="expertise-card p-8 rounded-xl text-center">
+                <div class="text-center">
+                    <i class="fa-brands fa-react text-5xl text-purple-500"></i>
+                </div>
+                <h3 class="font-bold text-2xl mt-4 text-white">Web Development</h3>
+                <h4 class="font-mono text-lg text-gray-400">HTML,Javascript, NodeJs, expressJs,MonogoDB</h4>
+                <p class="text-sm text-gray-400 mt-4">
+                    learning and building full-stack web applications using modern frameworks and technologies.
+                </p>
+            </div>
+            
+            <!-- Expertise 3: Data Structures & Algorithms -->
+            <div class="expertise-card p-8 rounded-xl text-center"> 
+                <div class="text-center">
+                    <i class="fa-solid fa-database text-5xl text-purple-500"></i>
+                </div>
+                <h3 class="font-bold text-2xl mt-4 text-white">Data Structures & Algorithms</h3>
+                <h4 class="font-mono text-lg text-gray-400">Arrays, Linked Lists, Trees, Graphs, Sorting & Searching</h4>
+                <p class="text-sm text-gray-400 mt-4">
+                    Strong foundation in core data structures and algorithms, enabling efficient problem-solving and optimized code.
+                </p>
+        </div>
+    </section>
+
+    <!-- 3.  PROJECTS SECTION -->
+    <section id="work" class="min-h-screen pt-20 p-8 flex flex-col items-center bg-[#1A1A1A]">
+        <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-4">My Projects</h2>
+        <p class="text-md text-gray-400 mb-12">Putting my skills to the test with real-world applications.</p>
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Project 1: YelpCamp -->
+            <div class="project-card rounded-xl overflow-hidden">
+                <!-- Placeholder Image (Replace with your actual hosted image URL) -->
+                <img src="yelpcamp.png" alt="YelpCamp" class="w-full h-auto object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-white">YelpCamp</h3>
+                    <p class="text-sm text-gray-400 mt-2">Web Development</p>
+                    <!-- Documented Source Code Link -->
+                    <a href="https://github.com/reetig/YelpCamp" target="_blank" class="block mt-4 text-purple-400 hover:text-purple-300 font-bold text-sm">
+                        <i class="fa-brands fa-github mr-1"></i> View Source
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 2: Expense Tracker -->
+            <div class="project-card rounded-xl overflow-hidden">
+                <img src="expense tracker.jpg" alt="Expense Tracker" class="w-full h-auto object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-white">Console based Expense Tracker</h3>
+                    <p class="text-sm text-gray-400 mt-2">Data Structues and Algorithms</p>
+                    <a href="https://github.com/reetig/ExpenseTracker_AVLTrees" target="_blank" class="block mt-4 text-purple-400 hover:text-purple-300 font-bold text-sm">
+                        <i class="fa-brands fa-github mr-1"></i> View Source
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 3: 8-bit Calculator -->
+            <div class="project-card rounded-xl overflow-hidden">
+                <img src="8_bit.jpg" alt="8-bit Calculator Screenshot" class="w-full h-auto object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-white">8-bit Calculator</h3>
+                    <p class="text-sm text-gray-400 mt-2">Digital Circuits and Systems</p>
+                    <a href="https://github.com/reetig/DCMP_8bit_CALCULATOR" target="_blank" class="block mt-4 text-purple-400 hover:text-purple-300 font-bold text-sm">
+                        <i class="fa-brands fa-github mr-1"></i> View Source
+                    </a>
+                </div>
+            </div>
+             <!-- Project 4: Custom shell -->
+            <div class="project-card rounded-xl overflow-hidden">
+                <img src="custom_shell.png" alt="Custom Shell Screenshot" class="w-full h-auto object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-white">Custom Shell</h3>
+                    <p class="text-sm text-gray-400 mt-2">Operating Systems</p>
+                    <a href="https://github.com/reetig/OS_custom_shell" target="_blank" class="block mt-4 text-purple-400 hover:text-purple-300 font-bold text-sm">
+                        <i class="fa-brands fa-github mr-1"></i> View Source
+                    </a>
+                </div>
+            </div>
+               <!-- Project 5: chat App -->
+            <div class="project-card rounded-xl overflow-hidden">
+                <img src="chatapp.jpg" alt="Chat App Screenshot" class="w-full h-auto object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-white">Chat App</h3>
+                    <p class="text-sm text-gray-400 mt-2">Web Sockets</p>
+                    <a href="https://github.com/reetig/websockets-github" target="_blank" class="block mt-4 text-purple-400 hover:text-purple-300 font-bold text-sm">
+                        <i class="fa-brands fa-github mr-1"></i> View Source
+                    </a>
+                </div>
+            </div>
+                <!-- Project 6: Heap Management -->
+            <div class="project-card rounded-xl overflow-hidden">
+                <img src="heap.png" alt="Heap Management Screenshot" class="w-full h-auto object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-white">Heap Management</h3>
+                    <p class="text-sm text-gray-400 mt-2">Memory Management</p>
+                    <a href="https://github.com/reetig/Heap-Managment" target="_blank" class="block mt-4 text-purple-400 hover:text-purple-300 font-bold text-sm">
+                        <i class="fa-brands fa-github mr-1"></i> View Source
+                    </a>
+                </div>
+            </div>
+            
+        
+        </div>
+        
+    </section>
+
+    <!-- 4. PROFESSIONAL EXPERIENCE SECTION -->
+    <section id="experience" class="min-h-screen pt-20 p-8 flex flex-col items-center">
+        <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-12">Professional Experience</h2>
+
+        <div class="max-w-3xl w-full mx-auto space-y-4">
+            
+            <!-- Experience Item 1 -->
+            <div class="accordion-container shadow-xl rounded-lg overflow-hidden">
+                <div class="accordion-header p-4 flex justify-between items-center text-white text-lg font-semibold" data-target="exp-3" onclick="toggleAccordion('exp-3', this)">
+                    <span>Upcoming SWE intern @ Google India</span>
+                    <span class="text-sm">may 2026 - july 2026 <i class="fa-solid fa-plus ml-2 transition-transform duration-300"></i></span>
+                </div>
+                <div id="exp-3" class="accordion-content">
+                    <div class="p-4 text-gray-300">
+                        <p>Selected for Software Engineering Internship at Google India for Summer 2026.<br>
+                            Skills: Data Structure and Algorithms, Object Oriented Programming, C++, web development
+                        </p>
+
+                </div>
+            </div>
+            
+            <!-- Education & Awards Section -->
+            <div class="mt-12 pt-8 border-t border-[#333333]">
+                <h3 class="text-3xl font-bold text-white mb-4">Education & Awards</h3>
+                <div class="bg-[#1A1A1A] p-6 rounded-lg shadow-inner space-y-3">
+
+                    
+                    <div class="text-lg text-gray-300">
+                        <i class="fa-solid fa-graduation-cap mr-2"></i> B. Tech in CSE@ VNIT (2023 - 2027)
+                    </div>
+                     <div class="text-lg text-gray-300">
+                        <i class="fa-solid fa-graduation-cap mr-2"></i> class 12th from Bal bharati public school (2022 - 2023)
+                    </div>
+                    <div class="text-lg text-grey-400">
+                        <i class="fa-solid fa-award mr-2"></i>JEE MAINS- 7668 CRL rank (2023)
+                    </div>
+                    <div class="text-lg text-gray-300">
+                        <i class="fa-solid fa-award mr-22"></i> 12th Board-95.0% (2023)
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. CONTACT SECTION -->
+    <section id="contact" class="min-h-screen pt-20 p-8 flex flex-col items-center bg-[#121212]">
+        
+        <div class="max-w-3xl w-full p-8 md:p-12 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-8">Let's Connect and Collaborate</h2>
+            <p class="text-lg text-gray-300 mb-8">
+                I'm currently seeking 6 month internship opportunities starting in 2026. Feel free to connect regarding development,  projects, or just to network!
+            </p>
+
+            <a href="mailto:bt23cses13@students.vnit.ac.in" class="text-2xl font-bold text-purple-400 hover:text-purple-300 hover:underline transition-colors duration-300">bt23cses13@students.vnit.ac.in</a>
+
+            <h3 class="font-bold text-gray-400 mt-8 mb-4">SOCIAL & MESSAGING</h3>
+            <div class="space-y-3 text-lg">
+                <p><i class="fa-brands fa-linkedin w-6 text-purple-300"></i> <a href="https://www.linkedin.com/in/reetigup/" target="_blank" class="hover:text-white transition-colors">LinkedIn</a></p>
+                <p><i class="fa-solid fa-code w-6 text-purple-300"></i> <a href="https://leetcode.com/u/reetig12/" target="_blank" class="hover:text-white transition-colors">LeetCode</a></p>
+                <p><i class="fa-brands fa-github w-6 text-purple-300"></i> <a href="https://github.com/reetig12" target="_blank" class="hover:text-white transition-colors">Github</a></p>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- Scroll-to-Top Button -->
+    <button id="scrollToTop" class="fixed bottom-6 right-6 p-4 bg-purple-500 rounded-full shadow-lg text-white text-xl hidden transition-opacity duration-300 opacity-0 hover:bg-purple-600" title="Go to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Link External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
